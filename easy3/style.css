@@ -1,0 +1,124 @@
+@font-face {
+  font-family: hihi;
+  src: url(./fonnts.com-neogrotesk-regular.otf);
+}
+
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+  font-family: hihi;
+  background: #ece9e6;
+}
+
+/* logo ------------------------------------*/
+.logo {
+  position: relative;
+  top: 8%;
+}
+
+.logo img {
+  height: 80px;
+  width: 120px;
+}
+
+ /* main heading -------------------------- */
+.mainheading {
+  position: absolute;
+  top: 10%;
+  left: 20%;
+  font-size: 20px;
+  line-height: 5px;
+}
+
+.diff {
+  position: absolute;
+  top: 20%;
+  left: 30%;
+  font-size: 20px;
+  padding: 5px;
+}
+
+h1 {
+  font-size: 800;
+}
+.headimg {
+  position: relative;
+  top: 15px;
+}
+.red {
+  color: #5a0303;
+}
+
+.grey {
+  color: #b6a8a8;
+}
+p {
+  font-size: x-small;
+  color: #5a2121;
+}
+.upperpara {
+  position: absolute;
+  top: 35%;
+  left: 31%;
+}
+
+/* lefthead ---------------------------------*/
+.lefthead {
+  position: absolute;
+  top: 50%;
+  left: 2%;
+}
+.lefthead p {
+  text-decoration: underline;
+  font-size: large;
+}
+
+/* visuals -----------------------------------*/
+
+.visuals {
+  position: absolute;
+  top: 45%;
+  left: 32%;
+  height: 205px;
+  width: 700px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.visuals img {
+  height: 200px;
+  border-radius: 15px;
+}
+
+
+/* .lowerheading -----------------------------*/
+
+.lowerheading {
+  position: absolute;
+  top: 75%;
+  left: 23%;
+  text-align: center;
+  font-size: 38px;
+}
+
+.lowerpara {
+  position: absolute;
+  top: 90%;
+  left: 32%;
+}
+
+
+.rightcorner {
+  position: absolute;
+  left: 90%;
+  top: 8%;
+  text-align: end;
+  font-weight: 600;
+}

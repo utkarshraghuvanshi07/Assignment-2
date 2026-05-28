@@ -1,0 +1,170 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+#main {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(to right, rgb(255, 255, 255) 50%, #b6382c 50%);
+}
+
+#header h1 {
+  color: #17352f;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+#header {
+  height: 80px;
+  width: 100%;
+  /* background-color: rgb(15, 211, 255); */
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  margin-left: 30px;
+}
+
+#headright {
+  position: absolute;
+  left: 58%;
+  display: flex;
+
+  gap: 50px;
+}
+
+#headright p {
+  font-family: "Poppins", sans-serif;
+  color: #fff6ed;
+  font-size: 16px;
+  font-weight: 400;
+}
+
+#headleft {
+  display: flex;
+  gap: 100px;
+}
+
+#headleft input {
+  height: 35px;
+  width: 200px;
+  border: 1px solid rgb(99, 99, 99);
+  border-radius: 20px;
+  padding-left: 10%;
+  background: #ececec;
+}
+
+#mainimg {
+  height: 550px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+#classification {
+  height: 40px;
+  width: 100px;
+  position: absolute;
+  top: 60%;
+  left: 4%;
+  transform: rotate(270deg);
+}
+#classification h1 {
+  font-size: 50px;
+  font-weight: 900;
+  color: #17352f;
+  font-family: "Cormorant Garamond", serif;
+}
+
+#list {
+  position: absolute;
+  height: 550px;
+  width: 120px;
+  top: 20%;
+  left: 20%;
+}
+#list ul {
+  list-style-type: disc;
+}
+#list ul li::marker {
+  color: #b6382c;
+  font-size: 1.2em;
+}
+#list li {
+  font-size: 16px;
+  line-height: 20px;
+  padding: 15px;
+  color: #17352f;
+  font-family: "Poppins", sans-serif;
+}
+
+/* details --------------------------- */
+
+#details {
+  height: 550px;
+  width: 250px;
+  /* border: 2px solid black; */
+  position: absolute;
+  top: 20%;
+  left: 70%;
+}
+
+.smallimg {
+  height: 180px;
+}
+
+#details h1 {
+  font-size: 52px;
+  font-weight: 400;
+  line-height: 0.95;
+  padding: 0.1xp;
+  margin: 10px 10px 10px 0px;
+  font-family: "Cormorant Garamond", serif;
+  color: white;
+}
+
+.line {
+  height: 150px;
+  width: 3px;
+  border: 2px solid black;
+}
+#info {
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#info p {
+  line-height: 20px;
+  margin: 15px;
+  color: #fff6ed;
+}
+.price {
+  margin-top: 20px;
+  font-size: 54px;
+  font-weight: 700;
+  color: #e5c896;
+}
+
+.prices p {
+  margin: 20px;
+  color: #fff6ed;
+}
+button {
+  height: 50px;
+  width: 250px;
+  text-align: center;
+  background-color: #e5c896;
+  color: #2e241a;
+  border-radius: 10px;
+  font-family: "Poppins", sans-serif;
+}
