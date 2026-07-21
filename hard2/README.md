@@ -6,6 +6,11 @@ A modern product landing page built using **HTML** and **CSS**. This project foc
 
 ---
 
+## 🚀 Live Demo
+
+https://assignment-2-dusky-sigma.vercel.app
+
+
 ## ✨ Features
 
 - Modern product landing page
