@@ -8,6 +8,12 @@ This project was created as part of my frontend practice to improve layout build
 
 ---
 
+## 🌐 Live Demo
+
+https://assignment-2-fbs5.vercel.app/
+
+---
+
 ## ✨ Features
 
 - Modern split-screen layout
@@ -44,9 +50,7 @@ This project was created as part of my frontend practice to improve layout build
 
 ---
 
-## 🌐 Live Demo
 
----
 
 ## 🎯 Learning Outcome
 
